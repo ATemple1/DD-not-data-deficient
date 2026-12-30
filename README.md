@@ -146,9 +146,9 @@ Read by `00_scopus_extraction.R`, which uses `sci_name` only.
 | Source | Used for | Version / access date | Link |
 |---|---|---|---|
 | Scopus | `papers` in `scopus_results_final.csv` | Extracted 10 August 2026 | https://www.scopus.com |
-| Scopus | `papers` in `species_papers_final.csv` | <access date> | https://www.scopus.com |
-| IUCN Red List of Threatened Species | Species and `status` in `species_papers_final.csv` | Version 2025-2; accessed <date> | https://www.iucnredlist.org |
-| IUCN Red List of Threatened Species | DD species list and assessment years in `DD_species.csv` and `scopus_results_final.csv` | <version>; accessed <date> | https://www.iucnredlist.org |
+| Scopus | `papers` in `species_papers_final.csv` | Extracted 02 June 2026 | https://www.scopus.com |
+| IUCN Red List of Threatened Species | Species and `status` in `species_papers_final.csv` | Version 2025-2 | https://www.iucnredlist.org |
+| IUCN Red List of Threatened Species | DD species list and assessment years in `DD_species.csv` and `scopus_results_final.csv` | Version 2025-2 | https://www.iucnredlist.org |
 
 **scopus_results_final.csv:** one Scopus search per DD species, for the accepted scientific name in the title, abstract or keywords, without synonyms. Restricted to articles, reviews, book chapters, letters and notes. The full code is in `analysis/00_scopus_extraction.R`. `pub` and `assessed` were added afterwards from the Red List and are not created by that script.
 
