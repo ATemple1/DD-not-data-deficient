@@ -1,0 +1,25 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+~$*
+
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+Rplots.pdf
+
+# Generated output (rebuilt by analysis/); keep the folder itself
+output/*
+!output/.gitkeep
+# To ship a generated file, un-ignore it explicitly, e.g.:
+# !output/species_predictions.csv
+
+# Manuscript and rendered files
+*.docx
+*.html
+
+# Large or non-redistributable data (README explains how to obtain)
+# data/<file>
