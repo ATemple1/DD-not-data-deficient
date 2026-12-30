@@ -2,7 +2,7 @@
 
 **Andrew J. Temple**
 
-Code and data for Temple (202X) When Data Deficient Does Not Mean Data Deficient. *Conservation Letters*. https://doi.org/10.1111/con4.70113
+Code and data for Temple (2027) When Data Deficient Does Not Mean Data Deficient. *Conservation Letters*. https://doi.org/10.1111/con4.70113
 
 ## Overview
 
@@ -158,7 +158,7 @@ Read by `00_scopus_extraction.R`, which uses `sci_name` only.
 
 ## Citation
 
-Temple, A. J. When Data Deficient Does Not Mean Data Deficient. *Conservation Letters*. https://doi.org/10.1111/con4.70113
+Temple, A. J. 2027. When Data Deficient Does Not Mean Data Deficient. *Conservation Letters*. https://doi.org/10.1111/con4.70113
 
 ## License
 
